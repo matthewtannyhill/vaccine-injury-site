@@ -2492,6 +2492,9 @@ This article is for informational purposes only and is not legal advice. Vaccine
   {
     slug: "how-long-does-a-vicp-claim-take",
     title: "How Long Does a VICP Claim Take?",
+    seoTitle: "How Long Does a VICP Claim Take? 2 to 3 Years on Average",
+    seoDescription:
+      "Most VICP claims take years, not months. HRSA's average is 2 to 3 years, the 240-day mark is a checkpoint, and three court decisions show the range.",
     excerpt:
       "HRSA says the average VICP petition takes 2 to 3 years to resolve. Here is what the law's 240-day timeline really means, why some cases move faster than others, and three real court decisions that show the range.",
     date: "October 2026",
@@ -4597,7 +4600,9 @@ This article is general information, not legal or medical advice, and it is not 
   {
     slug: "is-sirva-permanent",
     title: "Is SIRVA Permanent, and How Long Can It Last?",
-    seoTitle: "Is SIRVA Permanent? How Long Shoulder Pain Lasts",
+    seoTitle: "Is SIRVA Permanent? How Long SIRVA Symptoms Can Last",
+    seoDescription:
+      "SIRVA is not defined as permanent. Published accounts of how long SIRVA lasts run from weeks to many years, and some cases resolve.",
     excerpt:
       "SIRVA is not defined as permanent. Published courses vary widely. The VICP also has a separate rule that effects last more than six months.",
     date: "November 2026",
